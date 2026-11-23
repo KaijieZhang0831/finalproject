@@ -103,3 +103,18 @@ difference-in-differences estimator designed for staggered adoption.
 Adopting states may differ from other states in ways that change over
 time, which would violate parallel trends. The data are state-level and
 annual, and the outcome combines firearm suicides and homicides.
+
+### AI Statement
+
+As I was not very familiar with modern machine learning methods for
+causal inference, but I am interested in using this final project as a
+practice of causal inference with ML. For the drafting of the proposal,
+I used an AI chatbot (claude, sonnet 5.5) to discover potential topics
+and interesting ideas. I reviewed the potential choices with a two-step
+prompt. I first ask for common causal inference and machine learning
+methods and the settings where each applies, and then discuss whether
+these methods are necessary or usable given the features of each
+dataset. However, considering feasibility, I am opting for a relatively
+conservative approach. I chose to make the regression methods taught in
+this course the primary analyses, kept the more advanced methods that I
+am interested in as optional extensions.
