@@ -18,7 +18,7 @@
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
 
 
-    <nav class="navbar navbar-expand-lg fixed-top bg-light" data-bs-theme="light" aria-label="Site navigation"><div class="container">
+    <nav class="navbar navbar-expand-lg fixed-top bg-primary" data-bs-theme="dark" aria-label="Site navigation"><div class="container">
 
     <a class="navbar-brand me-2" href="index.html">finalproject</a>
 
@@ -31,7 +31,9 @@
 
     <div id="navbar" class="collapse navbar-collapse ms-3">
       <ul class="navbar-nav me-auto">
-<li class="nav-item"><a class="nav-link" href="reference/index.html">Reference</a></li>
+<li class="nav-item"><a class="nav-link" href="articles/proposal.html">Proposal</a></li>
+<li class="nav-item"><a class="nav-link" href="articles/smoking_bmi.html">Smoking and BMI</a></li>
+<li class="nav-item"><a class="nav-link" href="articles/permitless_carry.html">Permitless carry</a></li>
 <li class="nav-item dropdown">
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
@@ -44,6 +46,7 @@
     <li><a class="dropdown-item" href="articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
   </ul>
 </li>
+<li class="nav-item"><a class="nav-link" href="reference/index.html">Reference</a></li>
       </ul>
 <ul class="navbar-nav">
 <li class="nav-item"><form class="form-inline" role="search">
@@ -60,12 +63,12 @@
   <main id="main" class="col-md-9"><div class="section level1">
 <div class="page-header"><h1 id="finalproject">finalproject<a class="anchor" aria-label="anchor" href="#finalproject"></a>
 </h1></div>
-<p>This project uses two public datasets to answer two public-health questions, and in each checks whether the answer depends on the method used. The first part uses NHANES 2009-2012 to ask whether current smoking, compared with never smoking, lowers body mass index (BMI) among US adults aged 20 to 80. Former smokers are excluded because quitting can itself change weight, and the analysis adjusts for age, sex, race/ethnicity, education, income-to-poverty ratio and survey cycle. Because age and income may relate to smoking and BMI in non-linear ways, the main estimate comes from a regression with smooth terms for age and income. Linear regression, k-nearest neighbors and random forests are then compared by cross-validation to check whether a linear adjustment is enough. A secondary question is whether the difference is the same at all ages and in both sexes. Double machine learning and a causal forest are included as a short extension.</p>
-<p>The second part combines the RAND State Firearm Law Database with CDC/NCHS age-adjusted firearm death rates to ask whether adopting a permitless carry law changed a state’s firearm death rate. The data cover the 50 states and D.C. from 2014 to 2024, and 23 states adopted such a law between 2016 and 2024. The main analysis is a regression with state and year fixed effects, with an event study to check whether adopting and non-adopting states followed similar trends before adoption. Because states adopted in different years, each group of states that adopted in the same year is also compared with states that had not yet adopted. The key limitation is that adopting states may differ from other states in ways that change over time.</p>
+<p>This project uses two public datasets to answer two public-health questions. The first part uses NHANES 2009-2012 to ask whether current smoking, compared with never smoking, lowers body mass index (BMI) among US adults aged 20 to 80. The main estimate comes from a regression that adjusts for age, sex, race/ethnicity, education, income and survey cycle, with smooth terms for age and income, and machine learning models check whether a linear adjustment is enough. After adjusting for these confounders, current smokers have a BMI about 1.65 kg/m² lower than never smokers, with a 95% confidence interval of 1.29 to 2.01.</p>
+<p>The second part combines the RAND State Firearm Law Database with CDC firearm death rates for 2014-2024 to ask whether adopting a permitless carry law changed a state’s firearm death rate. Twenty-three states adopted such a law between 2016 and 2024. The analysis compares adopting states with other states before and after adoption, using a regression with state and year fixed effects, an event study and comparisons by adoption year. There is no clear change in firearm mortality after adoption, with an estimate of about +1.2% and a 95% confidence interval of -2.1% to 5.3%.</p>
 <p>See the vignettes <a href="https://kaijiezhang0831.github.io/finalproject/articles/smoking_bmi.html">Smoking and body mass index in NHANES</a> and <a href="https://kaijiezhang0831.github.io/finalproject/articles/permitless_carry.html">Permitless carry laws and firearm mortality</a> for the analyses and findings, and the <a href="https://kaijiezhang0831.github.io/finalproject/articles/proposal.html">project proposal</a> for the original plan.</p>
 <p align="center">
 <img src="reference/figures/bmi_smoking_age.png" width="49%" alt="Mean BMI of current and never smokers by age group"><img src="reference/figures/firearm_rate_by_adoption.png" width="49%" alt="Firearm death rates by permitless carry adoption"></p>
-<p><em>The left figure shows the mean BMI of current and never smokers by age group, with 95% confidence intervals, for adults in NHANES 2009-2012 without survey weights. The right figure shows the mean age-adjusted firearm death rate by year in each group of states that adopted a permitless carry law in the same year, in red, and in states that had not adopted one by 2024, in grey. Shaded years have the law in force. States that adopted before 2014 are not shown.</em></p>
+<p><em>The left figure shows mean BMI by age group for current and never smokers, with 95% confidence intervals. The right figure shows the mean firearm death rate in each group of states that adopted the law in the same year, in red, and in states that had not adopted by 2024, in grey. Shaded years have the law in force.</em></p>
 <div class="section level2">
 <h2 id="data-sources">Data sources<a class="anchor" aria-label="anchor" href="#data-sources"></a>
 </h2>

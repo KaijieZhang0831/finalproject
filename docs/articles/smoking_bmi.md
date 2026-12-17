@@ -424,7 +424,7 @@ also finds a small difference in young adults and a larger one from age
   exploratory question, and the age pattern may partly come from illness
   in older smokers.
 
-## Limitations
+## Limitations and future directions
 
 - The data come from a single point in time, so reverse causation is
   possible. Some people smoke to control their weight, and illnesses
@@ -436,3 +436,6 @@ also finds a small difference in young adults and a larger one from age
 - Unmeasured confounders, such as diet, may remain. The analysis also
   ignores the survey weights, so the results may not represent the US
   population.
+- Future work could repeat the analysis in later NHANES cycles to check
+  whether the age pattern holds, and could use logistic regression to
+  study obesity, defined as a BMI of 30 or more, as a yes or no outcome.

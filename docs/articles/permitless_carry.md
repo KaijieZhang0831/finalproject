@@ -442,7 +442,7 @@ states. Both intervals include zero.
   few years after adoption, because 12 of the 23 adopting states had the
   law in force for three years or less by 2024.
 
-## Limitations
+## Limitations and future directions
 
 - Parallel trends cannot be proven. Adopting states differ from other
   states in politics and region, and these differences could change over
@@ -453,3 +453,7 @@ states. Both intervals include zero.
   data after adoption.
 - The outcome combines firearm suicides and homicides, and a law could
   affect them differently.
+- Future work could repeat the analysis separately for firearm suicides
+  and firearm homicides, and could add later years of data as they
+  become available, so that the effect of the law can be followed over a
+  longer period.

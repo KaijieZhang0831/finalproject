@@ -18,7 +18,7 @@
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
 
 
-    <nav class="navbar navbar-expand-lg fixed-top bg-light" data-bs-theme="light" aria-label="Site navigation"><div class="container">
+    <nav class="navbar navbar-expand-lg fixed-top bg-primary" data-bs-theme="dark" aria-label="Site navigation"><div class="container">
 
     <a class="navbar-brand me-2" href="../index.html">finalproject</a>
 
@@ -31,8 +31,10 @@
 
     <div id="navbar" class="collapse navbar-collapse ms-3">
       <ul class="navbar-nav me-auto">
-<li class="nav-item"><a class="nav-link" href="../reference/index.html">Reference</a></li>
-<li class="active nav-item dropdown">
+<li class="nav-item"><a class="nav-link" href="../articles/proposal.html">Proposal</a></li>
+<li class="active nav-item"><a class="nav-link" href="../articles/smoking_bmi.html">Smoking and BMI</a></li>
+<li class="nav-item"><a class="nav-link" href="../articles/permitless_carry.html">Permitless carry</a></li>
+<li class="nav-item dropdown">
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
 <li><a class="dropdown-item" href="../articles/proposal.html">Project Proposal</a></li>
@@ -44,6 +46,7 @@
     <li><a class="dropdown-item" href="../articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
   </ul>
 </li>
+<li class="nav-item"><a class="nav-link" href="../reference/index.html">Reference</a></li>
       </ul>
 <ul class="navbar-nav">
 <li class="nav-item"><form class="form-inline" role="search">
@@ -515,13 +518,14 @@ Figure 1: Mean BMI by age group and smoking status. Bars are 95% confidence int
 <li>The crude difference, 0.85 kg/m<sup>2</sup>, is smaller than the adjusted one. This is mainly because smokers are less often college graduates, who have the lowest BMI, and because BMI does not change linearly with age.</li>
 <li>Adjusting with linear terms gives 1.21 kg/m<sup>2</sup>, less than the spline model. The random forest predicts BMI better than linear regression, which also suggests that the linear adjustment is not enough. Double machine learning gives 1.64 kg/m<sup>2</sup>, similar to the spline model.</li>
 <li>The difference is small in adults aged 20-39 and about 2 to 2.5 kg/m<sup>2</sup> from age 40 on. It is also larger in men than in women. This was an exploratory question, and the age pattern may partly come from illness in older smokers.</li>
-</ul></section><section class="section level2"><h2 id="limitations">Limitations<a class="anchor" aria-label="anchor" href="#limitations"></a>
+</ul></section><section class="section level2"><h2 id="limitations-and-future-directions">Limitations and future directions<a class="anchor" aria-label="anchor" href="#limitations-and-future-directions"></a>
 </h2>
 <ul>
 <li>The data come from a single point in time, so reverse causation is possible. Some people smoke to control their weight, and illnesses such as lung disease or cancer can cause weight loss in older smokers. This could partly explain why the difference is largest at older ages.</li>
 <li>Heavy smokers who died early are not in the sample.</li>
 <li>Smoking is self-reported and coded as yes or no, with no information on how much people smoke.</li>
 <li>Unmeasured confounders, such as diet, may remain. The analysis also ignores the survey weights, so the results may not represent the US population.</li>
+<li>Future work could repeat the analysis in later NHANES cycles to check whether the age pattern holds, and could use logistic regression to study obesity, defined as a BMI of 30 or more, as a yes or no outcome.</li>
 </ul></section><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);

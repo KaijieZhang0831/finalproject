@@ -1,6 +1,20 @@
 url: https://kaijiezhang0831.github.io/finalproject/
 template:
   bootstrap: 5
+  bootswatch: flatly
+navbar:
+  structure:
+    left: [proposal, smoking, permitless, articles, reference]
+  components:
+    proposal:
+      text: Proposal
+      href: articles/proposal.html
+    smoking:
+      text: Smoking and BMI
+      href: articles/smoking_bmi.html
+    permitless:
+      text: Permitless carry
+      href: articles/permitless_carry.html
 articles:
 - title: Project
   navbar: ~
