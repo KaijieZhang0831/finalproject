@@ -19,7 +19,7 @@ Description: This package holds a BST260 final project with two analysis
 Depends: R (>= 4.4.0)
 Suggests: knitr, testthat, rmarkdown, pkgdown, quarto, NHANES, dplyr,
     ggplot2, caret, ranger, grf
-License: Artistic-2.0
+License: MIT + file LICENSE
 VignetteBuilder: quarto
 Encoding: UTF-8
 URL: https://github.com/KaijieZhang0831/finalproject

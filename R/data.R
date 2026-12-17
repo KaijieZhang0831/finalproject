@@ -6,7 +6,7 @@
 "cdcmurd"
 
 #' data from CDC on rates of mortality by firearm by state by year
-#' @note This data frame describes murder rates over time in the 50 states and D.C. 
+#' @note This data frame describes firearm death rates over time in the 50 states and D.C. 
 #' The dataset is available at [https://www.cdc.gov/nchs/state-stats/deaths/firearms.html](https://www.cdc.gov/nchs/state-stats/deaths/firearms.html)
 #' @format data.frame
 #' @docType data
