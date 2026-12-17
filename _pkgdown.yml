@@ -1,4 +1,16 @@
-url: https://github.com/vjcitn/bst260project-template
+url: https://kaijiezhang0831.github.io/finalproject/
 template:
   bootstrap: 5
+articles:
+- title: Project
+  navbar: ~
+  contents:
+  - proposal
+  - smoking_bmi
+  - permitless_carry
+- title: Course materials
+  navbar: Course materials
+  contents:
+  - instructions
+  - stubs
 

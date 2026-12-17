@@ -1,15 +1,24 @@
 Package: finalproject
-Title: project code and narrative
+Title: Smoking and BMI, and Permitless Carry Laws and Firearm Deaths
 Version: 0.0.2
 Authors@R:
     person(given = "Kaijie",
            family = "Zhang",
            role = c("aut", "cre"),
            email = "kaijiezhang@hsph.harvard.edu")
-Description: provide text on what your project emphasizes and 
-	accomplishes in three or more complete sentences.
+Description: This package holds a BST260 final project with two analysis
+    vignettes. The first uses NHANES 2009-2012 to estimate how much lower body
+    mass index is in adults who currently smoke than in adults who never
+    smoked, after adjusting for confounders with linear regression, splines
+    and machine learning checks. The second combines the RAND State Firearm
+    Law Database with CDC firearm death rates to ask whether adopting a
+    permitless carry law changed state firearm mortality, using regression
+    with state and year effects, an event study and comparisons by adoption
+    year. Each vignette documents data provenance, descriptive statistics,
+    findings and limitations.
 Depends: R (>= 4.4.0)
-Suggests: knitr, testthat, rmarkdown, pkgdown
+Suggests: knitr, testthat, rmarkdown, pkgdown, quarto, NHANES, dplyr,
+    ggplot2, caret, ranger, grf
 License: Artistic-2.0
 VignetteBuilder: quarto
 Encoding: UTF-8
